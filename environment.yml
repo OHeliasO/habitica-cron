@@ -1,0 +1,9 @@
+name: HABITICA
+channels:
+  - https://repo.anaconda.com/pkgs/main
+  - https://repo.anaconda.com/pkgs/r
+dependencies:
+  - python=3.11
+  - python-dotenv
+  - requests
+prefix: /home/helias/miniconda3/envs/HABITICA
