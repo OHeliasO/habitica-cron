@@ -2,8 +2,8 @@ name: Daily Habitica Cron
 
 on:
   schedule:
-    # ⏰ Runs every day at 01:00 UTC
-    - cron: "0 1 * * *"
+    # ⏰ Runs every day at 00:00 UTC
+    - cron: "0 0 * * *"
   workflow_dispatch:  # ✅ Allow manual trigger
 
 jobs:
